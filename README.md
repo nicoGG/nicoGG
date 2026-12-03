@@ -16,6 +16,14 @@ I’m a **freelancer developer** with a passion for **cutting-edge technology** 
 
 ---
 
+### 📱 **Personal Projects**
+
+- 🌱 **MiVa** — A health journal that brings meals, fasting, and weight tracking together with sleep and activity from Samsung Health.
+- 🧳 **Rumbo** — A travel checklist app for keeping track of what you still need to get ready before a trip.
+- 🗒️ **[NockNock](https://github.com/nicoGG/knocknock-front)** — A shared space for sticky notes, reminders, and tasks you can manage together on mobile or web.
+
+---
+
 ### ⚙️ **Tech Stack**
 
 #### **Frontend**  
@@ -37,10 +45,11 @@ I’m a **freelancer developer** with a passion for **cutting-edge technology** 
 
 ### 📈 **GitHub Stats**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nicogg&show_icons=true&theme=radical" alt="GitHub Stats" width="400"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicogg&layout=compact&theme=radical" alt="Top Languages" width="400"/>
-</p>
+| Public repos | Private repos | TypeScript (public) | Dart (public) |
+| :---: | :---: | :---: | :---: |
+| **[12](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse&type=repositories)** | **14** | **[6](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse+language%3ATypeScript&type=repositories)** | **[3](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse+language%3ADart&type=repositories)** |
+
+Counts exclude forks. Language totals cover public repositories and use GitHub’s primary language for each. Updated December 3, 2026.
 
 ---
 
