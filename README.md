@@ -45,11 +45,11 @@ I’m a **freelancer developer** with a passion for **cutting-edge technology** 
 
 ### 📈 **GitHub Stats**
 
-| Public repositories | TypeScript | Dart |
-| :---: | :---: | :---: |
-| **[12](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse&type=repositories)** | **[6](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse+language%3ATypeScript&type=repositories)** | **[3](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse+language%3ADart&type=repositories)** |
+| Public repos | Private repos | TypeScript (public) | Dart (public) |
+| :---: | :---: | :---: | :---: |
+| **[12](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse&type=repositories)** | **14** | **[6](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse+language%3ATypeScript&type=repositories)** | **[3](https://github.com/search?q=user%3AnicoGG+is%3Apublic+fork%3Afalse+language%3ADart&type=repositories)** |
 
-Public, non-fork repositories as of December 3, 2026. Language counts use each repository’s primary language.
+Counts exclude forks. Language totals cover public repositories and use GitHub’s primary language for each. Updated December 3, 2026.
 
 ---
 
